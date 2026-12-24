@@ -10,15 +10,16 @@ An unofficial userscript that downloads multipart ProMods files one at a time, w
 
 ## Requirements
 
-[Tampermonkey](https://www.tampermonkey.net/) or [Violentmonkey](https://violentmonkey.github.io/) (neither tested with this version). Greasemonkey 4+ is not supported.
+[Tampermonkey](https://www.tampermonkey.net/) or [Violentmonkey](https://violentmonkey.github.io/) (recommended). Greasemonkey 4+ is not supported.
 
 ## Installation
 ### Option A:
-1. Install a userscript manager. ([Violentmonkey](https://violentmonkey.github.io/) recommended)
+1. Install a userscript manager.
 2. Open `promods-auto-sequential-downloader.user.js` in this repository and click **Raw**.
 3. Confirm the installation.
 ### Option B:
-Install from [Greasyfork](https://greasyfork.org/en/scripts/612704-promods-auto-sequential-downloader)
+1. Install a userscript manager. 
+2. Install from [Greasyfork](https://greasyfork.org/en/scripts/612704-promods-auto-sequential-downloader)
 
 ## Usage
 
