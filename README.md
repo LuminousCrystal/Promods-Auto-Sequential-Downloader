@@ -41,4 +41,4 @@ Not affiliated with or endorsed by ProMods.
 
 ## License
 
-MIT. See [LICENSE](LICENSE).
+[MIT](LICENSE).
