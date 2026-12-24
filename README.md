@@ -18,7 +18,7 @@ An unofficial userscript that downloads multipart ProMods files one at a time, w
 2. Open `promods-auto-sequential-downloader.user.js` in this repository and click **Raw**.
 3. Confirm the installation.
 ### Option B:
-Greasyfork TBA
+Install from [Greasyfork](https://greasyfork.org/en/scripts/612704-promods-auto-sequential-downloader)
 
 ## Usage
 
