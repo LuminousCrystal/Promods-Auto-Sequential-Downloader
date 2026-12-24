@@ -1,4 +1,5 @@
 # ProMods Auto Sequential Downloader
+[![Install from Greasy Fork](https://img.shields.io/badge/Install-Greasy%20Fork-670000?style=for-the-badge&logo=tampermonkey)](https://greasyfork.org/en/scripts/612704-promods-auto-sequential-downloader)
 
 An unofficial userscript that downloads multipart ProMods files one at a time, waiting out the cooldown between parts. It does **not** bypass the site's download limits.
 
@@ -27,12 +28,6 @@ An unofficial userscript that downloads multipart ProMods files one at a time, w
 2. Click **Download Queue**.
 3. Choose the first and last part, then click **Start**.
 4. Leave the browser open and the computer awake.
-
-## Limitations
-
-- One package per queue.
-- Hidden tabs may be slowed by the browser, delaying the next part.
-- A queue left idle for more than 30 minutes is discarded.
 
 ## Credits
 
